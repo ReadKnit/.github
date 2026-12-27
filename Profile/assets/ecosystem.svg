@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">ReadKnit ecosystem</title>
+<desc id="desc">The ReadKnit Rust engine turns selected web pages into structured books. Chrome uses the engine via WebAssembly; the native rknit command line includes an MCP server. JavaScript plugins extend the browser export experience.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0d1536"/><stop offset=".55" stop-color="#172051"/><stop offset="1" stop-color="#333a8a"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#303b8b"/><stop offset="1" stop-color="#253070"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#858efa"/><stop offset="1" stop-color="#84eddc"/></linearGradient>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#a3b1ff"/></marker>
+  <style>
+    text{font-family:Inter,Arial,sans-serif}
+    .b{font-weight:700;fill:#f8fbff}
+    .m{font-weight:500;fill:#d6ddfc}
+    .sm{font-size:14px;letter-spacing:2.2px;font-weight:700;fill:#b6c2fc}
+    .mono{font-family:'DejaVu Sans Mono',monospace}
+    .ac{fill:#84efdb}
+  </style>
+  <clipPath id="canvas"><rect width="1280" height="720" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#canvas)">
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g fill="none" stroke="#8f9bff" opacity=".12" stroke-width="1.5">
+    <ellipse cx="1150" cy="400" rx="420" ry="580" transform="rotate(42 1150 400)"/>
+    <ellipse cx="1150" cy="400" rx="500" ry="640" transform="rotate(42 1150 400)"/>
+    <ellipse cx="1150" cy="400" rx="600" ry="700" transform="rotate(42 1150 400)"/>
+  </g>
+  <g fill="#b8c5ff" opacity=".75">
+    <circle cx="938" cy="77" r="2"/><circle cx="1054" cy="119" r="1.5"/><circle cx="1189" cy="40" r="2"/><circle cx="1204" cy="143" r="1.8"/>
+    <path d="M1137 73l3.2 9.8 9.8 3.2-9.8 3.2-3.2 9.8-3.2-9.8-9.8-3.2 9.8-3.2z"/>
+  </g>
+  <!-- Header -->
+  <g transform="translate(56 32)">
+    <text x="0" y="28" font-size="31" class="b">ReadKnit</text>
+    <rect x="159" y="2" width="189" height="31" rx="15.5" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="175" y="22" class="sm" font-size="12" style="letter-spacing:1.35px">OPEN SOURCE</text>
+  </g>
+  <text x="56" y="121" class="b" font-size="44" letter-spacing="-1.7">One foundation. <tspan class="ac">Multiple workflows.</tspan></text>
+  <text x="56" y="157" class="m" font-size="23">Turn selected web pages into portable, searchable knowledge.</text>
+  <!-- shared source-to-core -->
+  <rect x="56" y="190" width="1168" height="108" rx="16" fill="#131d43" fill-opacity=".9" stroke="#8391df" stroke-opacity=".5"/>
+  <g transform="translate(78 216)" stroke="#94a5ff" stroke-width="2.3" stroke-linejoin="round" fill="none">
+    <rect x="0" y="8" width="42" height="46" rx="5" fill="#202d61"/><rect x="7" y="0" width="42" height="46" rx="5" fill="#354281"/>
+    <path d="M15 12h25m-25 8h25m-25 8h17" stroke-linecap="round"/>
+  </g>
+  <text x="145" y="231" class="sm">INPUT</text>
+  <text x="145" y="260" class="b" font-size="26">Web pages</text>
+  <text x="145" y="280" class="m" font-size="15.5">Discover · choose · order</text>
+  <path d="M352 243 H419" stroke="#a3b1ff" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <rect x="442" y="203" width="768" height="82" rx="12" fill="url(#core)" stroke="#7f91ff" stroke-opacity=".6"/>
+  <g transform="translate(465 222)" fill="none" stroke="#91eedc" stroke-width="2" stroke-linejoin="round">
+    <path d="M22 0l21 11v22L22 44 1 33V11z"/><path d="M22 0v22m21-11-21 11L1 11m21 11v22"/>
+  </g>
+  <text x="526" y="229" class="sm" fill="#9cf4e2">SHARED FOUNDATION</text>
+  <text x="526" y="260" class="b" font-size="29">rknit <tspan class="m" font-size="20">/ Rust engine</tspan></text>
+  <text x="1183" y="250" text-anchor="end" class="m" font-size="16">Extract · structure · export</text>
+  <!-- branch rails -->
+  <path d="M824 298 V325 H340 V347" fill="none" stroke="#adb8ff" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M824 325 H936 V347" fill="none" stroke="#adb8ff" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="824" cy="325" r="4.8" fill="#a3b1ff"/>
+  <!-- browser client -->
+  <rect x="56" y="349" width="568" height="178" rx="17" fill="#19234d" stroke="#8796f7" stroke-opacity=".8"/>
+  <rect x="57" y="349" width="566" height="4" rx="2" fill="#8796fa"/>
+  <g transform="translate(82 373)" fill="none" stroke="#a9b7ff" stroke-width="2.2" stroke-linecap="round">
+    <rect width="50" height="43" rx="7"/>
+    <path d="M0 11h50M7 5.5h.4M13 5.5h.4M19 5.5h.4" />
+    <path d="M14 23 h22 M14 30 h16 M14 36 h19" stroke="#83eedb"/>
+  </g>
+  <text x="151" y="387" class="sm">01 / READ</text>
+  <text x="151" y="423" class="b mono" font-size="28">chrome-extension</text>
+  <text x="82" y="458" class="m" font-size="20">Your offline reading library in Chrome.</text>
+  <text x="82" y="489" class="m" font-size="17.5">Discover · save · search · listen · export</text>
+  <rect x="464" y="371" width="139" height="29" rx="14.5" fill="#8796ff" fill-opacity=".13" stroke="#8796ff" stroke-opacity=".4"/>
+  <text x="533.5" y="391" class="b" text-anchor="middle" font-size="13.5">WebAssembly</text>
+  <!-- CLI client -->
+  <rect x="656" y="349" width="568" height="178" rx="17" fill="#172c48" stroke="#83efdb" stroke-opacity=".72"/>
+  <rect x="657" y="349" width="566" height="4" rx="2" fill="#83efdb"/>
+  <g transform="translate(682 373)" fill="none" stroke="#92f0df" stroke-width="2.4" stroke-linecap="round">
+    <rect width="50" height="43" rx="7"/>
+    <path d="M9 14 l8 7-8 7 M22 30 h17" />
+  </g>
+  <text x="751" y="387" class="sm">02 / AUTOMATE</text>
+  <text x="751" y="423" class="b mono" font-size="30">rknit <tspan class="b" font-size="24">CLI + MCP</tspan></text>
+  <text x="682" y="458" class="m" font-size="20">The native toolkit for developers and AI.</text>
+  <text x="682" y="489" class="m" font-size="17.5">Fetch · search · export · selectively share</text>
+  <rect x="1066" y="371" width="135" height="29" rx="14.5" fill="#83efdb" fill-opacity=".10" stroke="#83efdb" stroke-opacity=".43"/>
+  <text x="1133.5" y="391" class="b" text-anchor="middle" font-size="13.5">macOS / Linux</text>
+  <!-- plugin lane + connector-->
+  <path d="M340 527 V551" stroke="#adb8ff" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="56" y="554" width="568" height="110" rx="15" fill="#1e2c5e" stroke="#8796f7" stroke-opacity=".75"/>
+  <g transform="translate(82 576)" stroke="#b4c1ff" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 5h14V0c0-5 12-5 12 0v5h14v13h5c5 0 5 12 0 12h-5v14H26v-5c0-5-12-5-12 0v5H0V30h-5c-5 0-5-12 0-12h5z" transform="translate(5 3) scale(.9)"/>
+  </g>
+  <text x="151" y="578" class="sm">03 / EXTEND</text>
+  <text x="151" y="610" class="b mono" font-size="27">js-plugins</text>
+  <text x="151" y="637" class="m" font-size="17">JavaScript exporters for the browser client.</text>
+  <rect x="656" y="554" width="568" height="110" rx="15" fill="#121d39" fill-opacity=".8" stroke="#c3cefc" stroke-opacity=".3" stroke-dasharray="5 5"/>
+  <text x="684" y="583" class="sm">PORTABLE OUTPUTS</text>
+  <text x="684" y="614" class="b" font-size="23">EPUB · Markdown · HTML · JSONL</text>
+  <text x="684" y="640" class="m" font-size="17">Open formats for readers, notes and retrieval.</text>
+  <text x="56" y="698" class="m" font-size="14.5">Local by default</text>
+  <circle cx="201" cy="693" r="2.5" fill="#83efdb"/>
+  <text x="215" y="698" class="m" font-size="14.5">User-chosen content</text>
+  <circle cx="383" cy="693" r="2.5" fill="#83efdb"/>
+  <text x="395" y="698" class="m" font-size="14.5">MIT licensed</text>
+  <text x="1224" y="698" text-anchor="end" fill="#a5b3fa" font-size="13" letter-spacing="1.4">READ • AUTOMATE • EXTEND</text>
+</g>
+</svg>
